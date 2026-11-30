@@ -12,7 +12,7 @@ I'm also not watching the Short with you. I never see the video frame as content
 - does **not** use screenshots for titles, channels, faces, or anything else
 - does **not** read captions to decide what to do
 
-The overlay buttons show when a Short is fullscreen on screen. They hide when it isn't (including floating / tiny windows). Pause turns auto-scroll off; the up control skips once.
+The overlay buttons show when a Short is fullscreen on screen. They hide when it isn't (including floating / tiny windows). Auto-scroll starts off on every visit; tap the play circle to start it. You can hide the up arrow if you only want the play control. The up control skips once, with or without auto-scroll. Your arrow choice and chosen length stay on your phone; auto-scroll state is never stored.
 
 **Network:** the only thing the app fetches from the internet is a tiny public `version.json` (and, if you choose Update, the APK) from this releases repo, so you can get newer builds. That check is not tied to which Short you are watching.
 

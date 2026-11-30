@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>YT Short AutoScroll - Auto-scroll to the next Short when this one ends.</title>
-  <meta name="description" content="A small Android helper that scrolls to the next YouTube Short when the current one ends or loops, with floating pause and one-tap up buttons.">
+  <meta name="description" content="A small Android helper that starts paused and scrolls to the next YouTube Short when this one ends, loops, or runs past the length you pick. Skips posts and lives. Floating play and optional up buttons.">
   <meta name="theme-color" content="#F3EEE2">
   <meta property="og:title" content="YT Short AutoScroll - Auto-scroll to the next Short when this one ends.">
-  <meta property="og:description" content="A small Android helper that scrolls to the next YouTube Short when the current one ends or loops, with floating pause and one-tap up buttons.">
+  <meta property="og:description" content="A small Android helper that starts paused and scrolls to the next YouTube Short when this one ends, loops, or runs past the length you pick. Skips posts and lives. Floating play and optional up buttons.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mumayank.github.io/yt-short-autoscroll-releases/">
   <meta property="og:image" content="https://mumayank.github.io/yt-short-autoscroll-releases/assets/og.png">
@@ -69,7 +69,7 @@
         <div class="hero__copy">
           <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Android 11 and later. No account. No root.</p>
           <h1>One Short ends.<br>The <span class="mark">next</span> one <span class="circled">starts</span>.</h1>
-          <p class="hero__sub">A small Android helper that swipes to the next YouTube Short when this one ends or loops. Two floating buttons, no settings maze.</p>
+          <p class="hero__sub">A small Android helper that scrolls to the next YouTube Short when this one ends, loops, or runs past your limit. It starts paused. A play circle, an optional up arrow, no settings maze.</p>
           <div class="hero__cta">
             <a class="btn btn--install" href="./YT-Short-AutoScroll.apk">
               <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-download-simple"></use></svg>
@@ -103,8 +103,8 @@
     <div class="marquee-wrap">
       <div class="marquee" aria-hidden="true">
         <div class="marquee__track">
-          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND STILL POSTS <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
-          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND STILL POSTS <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
+          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND STILL POSTS <b>*</b> STARTS PAUSED <b>*</b> PICK 15 SECONDS TO 2 MINUTES <b>*</b> HIDE THE UP ARROW <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
+          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND STILL POSTS <b>*</b> STARTS PAUSED <b>*</b> PICK 15 SECONDS TO 2 MINUTES <b>*</b> HIDE THE UP ARROW <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
         </div>
       </div>
     </div>
@@ -116,8 +116,8 @@
           <div class="feature-a__copy reveal">
             <span class="ghost-num" aria-hidden="true">01</span>
             <h2>It ends.<br>It moves on.</h2>
-            <p class="lead">The app reads the progress line, not the video. When a Short finishes or loops, it swipes once.</p>
-            <p class="body">Lives and still posts get skipped, so clips keep playing while your hand stays out of it.</p>
+            <p class="lead">The app reads the progress line, not the video. When a Short finishes, loops, or runs past the length you pick, 15 seconds to 2 minutes, it swipes once.</p>
+            <p class="body">Lives, still posts, and anything longer than your limit get skipped while auto-scroll is on, so clips keep playing while your hand stays out of it.</p>
 
             <dl class="stats">
               <div><dt>Buttons</dt><dd>2</dd></div>
@@ -154,7 +154,7 @@
             <div class="feature-b__phone feature-b__phone--board">
               <div class="phone">
                 <div class="phone__screen">
-                  <img src="assets/img/feature-b-one.webp" width="760" height="1104" alt="A Short playing with the pause button showing two bars, which means auto-scroll is on." loading="lazy">
+                  <img src="assets/img/feature-b-one.webp" width="760" height="1104" alt="A Short playing with the floating button showing two bars, which means auto-scroll is on." loading="lazy">
                 </div>
               </div>
               <span class="tag tag--one">Auto on</span>
@@ -162,7 +162,7 @@
             <div class="feature-b__phone feature-b__phone--drop">
               <div class="phone">
                 <div class="phone__screen">
-                  <img src="assets/img/feature-b-two.webp" width="760" height="1104" alt="The same Short with the pause button showing a play glyph, which means auto-scroll is off." loading="lazy">
+                  <img src="assets/img/feature-b-two.webp" width="760" height="1104" alt="The same Short with the floating button showing a play glyph, which means auto-scroll is off." loading="lazy">
                 </div>
               </div>
               <span class="tag tag--two">Paused</span>
@@ -172,8 +172,8 @@
           <div class="feature-b__copy reveal">
             <span class="ghost-num" aria-hidden="true">02</span>
             <h2>Auto on.<br>Auto off.</h2>
-            <p class="lead">Tap the pause button and YouTube behaves like YouTube again. Tap it again and the swiping resumes.</p>
-            <p class="body">The buttons hide when a Short is not fullscreen, so they stay out of the feed.</p>
+            <p class="lead">Every visit starts paused. Tap the play circle and YouTube behaves like YouTube with auto-scroll on. Tap the pause glyph and it stops.</p>
+            <p class="body">The buttons hide when a Short is not fullscreen, so they stay out of the feed. Hide the up arrow in settings if you only want the play control.</p>
 
             <ul class="legend">
               <li><span class="legend__dot legend__dot--one" aria-hidden="true"></span><strong>Auto on</strong><span>The pause glyph. The next Short comes by itself.</span></li>
@@ -195,12 +195,13 @@
           <div class="bubble-panel__copy">
             <span class="pill pill--accent">the part that floats</span>
             <h2>Two buttons.<br>Not a menu.</h2>
-            <p class="lead lead--light">A pause circle and an up arrow, both half see-through, on top of the Short. No panel, no settings sheet, no second app.</p>
+            <p class="lead lead--light">A play or pause circle and an up arrow, both half see-through, on top of the Short. No panel, no settings sheet, no second app.</p>
 
             <ul class="ticks ticks--light">
-              <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-pause"></use></svg> Pause or resume auto-scroll</li>
+              <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-pause"></use></svg> Play or pause auto-scroll</li>
               <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-up"></use></svg> Tap up once to skip</li>
-              <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-x"></use></svg> Hidden outside a fullscreen Short</li>
+              <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-x"></use></svg> Hide the up arrow if you want only play</li>
+              <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-eye-slash"></use></svg> Gone outside a fullscreen Short</li>
             </ul>
 
             <p class="bubble-panel__foot">It does not know which Short you are watching. It knows where the line is.</p>
@@ -253,7 +254,7 @@
 
           <div class="notifs__art reveal">
             <figure class="notif notif--big">
-              <img src="assets/img/proof-large.webp" width="1060" height="865" alt="The app's screen with its icon, version v.1.22, a refresh button and Accessibility on in green." loading="lazy">
+              <img src="assets/img/proof-large.webp" width="1060" height="865" alt="The app's screen with its icon, a refresh button and Accessibility on in green." loading="lazy">
               <figcaption><span class="notif__dot" aria-hidden="true"></span> The whole app <span class="notif__muted">one version, one status line</span></figcaption>
             </figure>
 
@@ -284,7 +285,7 @@
 
           <figure class="map-card map-card--two">
             <div class="map-card__img">
-              <img src="assets/img/strip-two.webp" width="760" height="760" alt="The floating pause button showing a play glyph while auto-scroll is paused." loading="lazy">
+              <img src="assets/img/strip-two.webp" width="760" height="760" alt="The floating button showing a play glyph while auto-scroll is paused." loading="lazy">
             </div>
             <figcaption><span>02</span> Paused <em>your thumb is back in charge</em></figcaption>
           </figure>
@@ -308,12 +309,12 @@
           <div class="setup__copy reveal">
             <span class="ghost-num" aria-hidden="true">04</span>
             <h2>Two minutes.<br>Then forget it.</h2>
-            <p class="lead">Install the APK, turn on one accessibility service, open a Short. That is the whole setup.</p>
+            <p class="lead">Install the APK, turn on one accessibility service, open a Short. It starts paused; tap play when you want it to move.</p>
 
             <ol class="steps">
               <li><span>01</span><div><strong>Install the APK</strong><p>Allow the install when Android asks about this source.</p></div></li>
               <li><span>02</span><div><strong>Turn on the service</strong><p>Settings, Accessibility, YT Short AutoScroll, On.</p></div></li>
-              <li><span>03</span><div><strong>Open a Short</strong><p>The buttons appear when the clip fills the screen.</p></div></li>
+              <li><span>03</span><div><strong>Open a Short</strong><p>The play and up buttons appear when the clip fills the screen. Auto-scroll starts off.</p></div></li>
             </ol>
 
             <a class="link-chip" href="privacy.md">
@@ -327,7 +328,7 @@
           <div class="setup__art reveal">
             <div class="phone phone--setup">
               <div class="phone__screen">
-                <img src="assets/img/setup-screen.webp" width="900" height="1883" alt="The app's full home screen with its icon, version v.1.22, Accessibility on and an Open settings button." loading="lazy">
+                <img src="assets/img/setup-screen.webp" width="900" height="1883" alt="The app's full home screen with its icon, Accessibility on and an Open settings button." loading="lazy">
               </div>
             </div>
             <div class="setup__privacy">
@@ -366,7 +367,7 @@
           <article class="bento__card bento__card--background reveal">
             <div class="bento__copy">
               <h3>The feed keeps moving</h3>
-              <p>Lives and still posts are skipped on purpose.</p>
+              <p>Lives, still posts, and anything past your chosen length are skipped on purpose.</p>
             </div>
             <div class="bento__art bento__art--map">
               <img src="assets/ill/freelancer.svg" width="1000" height="880" alt="" loading="lazy">
@@ -377,7 +378,7 @@
             <span class="bento__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-up"></use></svg></span>
             <div class="bento__copy">
               <h3>Two controls</h3>
-              <p>Pause and up. No menu behind them.</p>
+              <p>Play and up. Hide the arrow and one remains.</p>
             </div>
           </article>
 
@@ -419,22 +420,22 @@
                 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-download-simple"></use></svg>
                 Install the APK
               </a>
-              <span class="cta__aside">Two buttons. That is the product.</span>
+              <span class="cta__aside">Play, an optional up arrow. That is the product.</span>
             </div>
             <ol class="install-steps">
               <li><span>01</span><div><strong>Download the APK</strong> from this page.</div></li>
               <li><span>02</span><div><strong>Allow the install</strong> when Android asks about this source.</div></li>
-              <li><span>03</span><div><strong>Turn on the service</strong> in Accessibility, then open a Short.</div></li>
+              <li><span>03</span><div><strong>Turn on the service</strong> in Accessibility, then open a Short. It starts paused; tap play.</div></li>
             </ol>
             <p class="install-note">Android may scan the APK because it has not seen the app before. If Play Protect blocks the install, allow it for YT Short AutoScroll in the Play Store settings and tap Update again inside the app.</p>
           </div>
 
           <div class="cta__art reveal">
-            <div class="ticket" aria-label="YT Short AutoScroll install pass, Android 11 and later, version 1.22">
+            <div class="ticket" aria-label="YT Short AutoScroll install pass, Android 11 and later, version 1.23">
               <div class="ticket__main">
                 <p class="ticket__kicker">Install pass</p>
                 <p class="ticket__brand">YT Short AutoScroll</p>
-                <p class="ticket__route">Android <span aria-hidden="true">/</span> v.1.22</p>
+                <p class="ticket__route">Android <span aria-hidden="true">/</span> v.1.23</p>
                 <div class="ticket__row"><span>Seq</span><strong>001</strong></div>
                 <div class="ticket__row"><span>Ready</span><strong>Now</strong></div>
                 <p class="ticket__link">YT-Short-AutoScroll.apk</p>
