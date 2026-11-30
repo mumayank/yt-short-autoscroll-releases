@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>YT Short AutoScroll - Auto-scroll to the next Short when this one ends.</title>
-  <meta name="description" content="A small Android helper that starts paused and scrolls to the next YouTube Short when this one ends, loops, or runs past the length you pick. Skips posts and lives. Floating play and optional up buttons.">
+  <meta name="description" content="A small Android helper that starts paused and scrolls to the next YouTube Short when this one ends, loops, or runs past your limit, one of six from 15 seconds to 2 minutes. The default is 30 seconds. Skips posts and lives while auto-scroll is on. Floating play and optional up buttons.">
   <meta name="theme-color" content="#F3EEE2">
   <meta property="og:title" content="YT Short AutoScroll - Auto-scroll to the next Short when this one ends.">
-  <meta property="og:description" content="A small Android helper that starts paused and scrolls to the next YouTube Short when this one ends, loops, or runs past the length you pick. Skips posts and lives. Floating play and optional up buttons.">
+  <meta property="og:description" content="A small Android helper that starts paused and scrolls to the next YouTube Short when this one ends, loops, or runs past your limit, one of six from 15 seconds to 2 minutes. The default is 30 seconds. Skips posts and lives while auto-scroll is on. Floating play and optional up buttons.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mumayank.github.io/yt-short-autoscroll-releases/">
   <meta property="og:image" content="https://mumayank.github.io/yt-short-autoscroll-releases/assets/og.png">
@@ -19,7 +19,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/img/hero-front.webp" as="image" type="image/webp">
+  <link rel="preload" href="assets/img/hero-back.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="styles.css?v=3">
   <script>
     (function () {
@@ -69,7 +69,7 @@
         <div class="hero__copy">
           <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Android 11 and later. No account. No root.</p>
           <h1>One Short ends.<br>The <span class="mark">next</span> one <span class="circled">starts</span>.</h1>
-          <p class="hero__sub">A small Android helper that scrolls to the next YouTube Short when this one ends, loops, or runs past your limit. It starts paused. A play circle, an optional up arrow, no settings maze.</p>
+          <p class="hero__sub">A small Android helper that scrolls to the next YouTube Short when this one ends, loops, or runs past your limit. It starts paused. A play circle, an optional up arrow, six limits from 15 seconds to 2 minutes, 30 seconds by default.</p>
           <div class="hero__cta">
             <a class="btn btn--install" href="./YT-Short-AutoScroll.apk">
               <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-download-simple"></use></svg>
@@ -83,7 +83,7 @@
           <div class="hero__phone hero__phone--back">
             <div class="phone">
               <div class="phone__screen">
-                <img src="assets/img/hero-back.webp" width="723" height="1555" alt="The same Shorts screen with auto-scroll paused, shown by a play glyph in the floating button." fetchpriority="low">
+                <img src="assets/img/hero-front.webp" width="723" height="1555" alt="A YouTube Short playing with auto-scroll on, shown by the pause glyph in the floating button." fetchpriority="low">
               </div>
             </div>
           </div>
@@ -91,7 +91,7 @@
           <div class="hero__phone hero__phone--front">
             <div class="phone">
               <div class="phone__screen">
-                <img src="assets/img/hero-front.webp" width="723" height="1555" alt="A YouTube Short playing with the app's floating pause and up buttons on the left edge." fetchpriority="high">
+                <img src="assets/img/hero-back.webp" width="723" height="1555" alt="A Shorts screen with auto-scroll paused, shown by a play glyph in the floating button." fetchpriority="high">
               </div>
             </div>
           </div>
@@ -103,8 +103,8 @@
     <div class="marquee-wrap">
       <div class="marquee" aria-hidden="true">
         <div class="marquee__track">
-          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND STILL POSTS <b>*</b> STARTS PAUSED <b>*</b> PICK 15 SECONDS TO 2 MINUTES <b>*</b> HIDE THE UP ARROW <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
-          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND STILL POSTS <b>*</b> STARTS PAUSED <b>*</b> PICK 15 SECONDS TO 2 MINUTES <b>*</b> HIDE THE UP ARROW <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
+          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND POSTS WHILE AUTO IS ON <b>*</b> STARTS PAUSED <b>*</b> SIX LIMITS, 30 SECONDS DEFAULT <b>*</b> HIDE THE UP ARROW IN SHORT LIMITS <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
+          <span>SCROLLS WHEN THE SHORT ENDS <b>*</b> SKIPS LIVES AND POSTS WHILE AUTO IS ON <b>*</b> STARTS PAUSED <b>*</b> SIX LIMITS, 30 SECONDS DEFAULT <b>*</b> HIDE THE UP ARROW IN SHORT LIMITS <b>*</b> PAUSE FROM THE SCREEN <b>*</b> ONE TAP UP <b>*</b> NO ROOT <b>*</b> NO ACCOUNT <b>*</b> FREE FOR LIFE <b>*</b> NOT AFFILIATED WITH YOUTUBE <b>*</b> </span>
         </div>
       </div>
     </div>
@@ -116,7 +116,7 @@
           <div class="feature-a__copy reveal">
             <span class="ghost-num" aria-hidden="true">01</span>
             <h2>It ends.<br>It moves on.</h2>
-            <p class="lead">The app reads the progress line, not the video. When a Short finishes, loops, or runs past the length you pick, 15 seconds to 2 minutes, it swipes once.</p>
+            <p class="lead">The app reads the progress line, not the video. When a Short finishes, loops, or runs past your limit, one of six from 15 seconds to 2 minutes with a 30 second default, it swipes once.</p>
             <p class="body">Lives, still posts, and anything longer than your limit get skipped while auto-scroll is on, so clips keep playing while your hand stays out of it.</p>
 
             <dl class="stats">
@@ -172,8 +172,8 @@
           <div class="feature-b__copy reveal">
             <span class="ghost-num" aria-hidden="true">02</span>
             <h2>Auto on.<br>Auto off.</h2>
-            <p class="lead">Every visit starts paused. Tap the play circle and YouTube behaves like YouTube with auto-scroll on. Tap the pause glyph and it stops.</p>
-            <p class="body">The buttons hide when a Short is not fullscreen, so they stay out of the feed. Hide the up arrow in settings if you only want the play control.</p>
+            <p class="lead">Every visit starts paused. Tap the play circle to turn auto-scroll on. Tap the pause glyph to stop it.</p>
+            <p class="body">The buttons hide when a Short is not fullscreen, so they stay out of the feed. Hide the up arrow with Show up arrow button under Short limits if you only want the play control; pick the short limit in the same section. The up arrow skips once even with auto-scroll off.</p>
 
             <ul class="legend">
               <li><span class="legend__dot legend__dot--one" aria-hidden="true"></span><strong>Auto on</strong><span>The pause glyph. The next Short comes by itself.</span></li>
@@ -368,7 +368,7 @@
           <article class="bento__card bento__card--background reveal">
             <div class="bento__copy">
               <h3>The feed keeps moving</h3>
-              <p>Lives, still posts, and anything past your chosen length are skipped on purpose.</p>
+              <p>Lives, still posts, and anything past your chosen length are skipped while auto-scroll is on.</p>
             </div>
             <div class="bento__art bento__art--map">
               <img src="assets/ill/freelancer.svg" width="1000" height="880" alt="" loading="lazy">
@@ -428,7 +428,7 @@
               <li><span>02</span><div><strong>Allow the install</strong> when Android asks about this source.</div></li>
               <li><span>03</span><div><strong>Turn on the service</strong> in Accessibility, then open a Short. It starts paused; tap play.</div></li>
             </ol>
-            <p class="install-note">Android may scan the APK because it has not seen the app before. If Play Protect blocks the install, allow it for YT Short AutoScroll in the Play Store settings and tap Update again inside the app.</p>
+            <p class="install-note">Android may scan the APK because it has not seen the app before. If Play Protect blocks the install, allow it for YT Short AutoScroll in the Play Store settings and install again.</p>
           </div>
 
           <div class="cta__art reveal">
